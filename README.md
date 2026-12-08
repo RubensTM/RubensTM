@@ -11,5 +11,6 @@ e gosto de automatizar o que dá pra automatizar.
 
 **Projetos**
 - **wp-auditor** — auditoria de segurança e configuração de sites WordPress (SSL, plugins, usuários admin, backup…), com histórico de notas e laudo por site. Node.js + React + PostgreSQL.
-- **Alertas com IA** — alertas do Uptime Kuma enviados para o chat da equipe, com uma camada de IA local (Ollama + Python).
+- **[kuma-alertas-ia](https://github.com/RubensTM/kuma-alertas-ia)** — alertas do Uptime Kuma explicados por uma IA local (Ollama + Python) antes de chegar no chat da equipe.
+- **[Huber](https://github.com/RubensTM/huber-assistente-ia)** — assistente de IA em popup que responde pelos artigos da base de conhecimento e abre chamado se não resolver ([demo](https://rubenstm.github.io/huber-assistente-ia/)).
 - **Estudos de front-end** — desafios do [Frontend Mentor](https://www.frontendmentor.io) e meu [portfólio](https://rubenstm.github.io/Portfolio-Horizontal/).
